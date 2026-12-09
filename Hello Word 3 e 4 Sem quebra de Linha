@@ -1,0 +1,8 @@
+using System;
+class HelloWorld3E4 {
+  static void Main() {
+    Console.Write("Hello Word 3!"); // sem pula linha
+
+    Console.Write(" Hello Word 4!"); // sem quebra da linha
+  }
+}
