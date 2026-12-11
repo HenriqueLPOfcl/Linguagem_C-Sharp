@@ -1,0 +1,22 @@
+using System;
+class Varaveis1 {
+  static void Main() {
+    string nome = "Henrique";
+    char sexo = 'M'; 
+    bool estuda = true; 
+    int idade = 20;
+    long parentes = 30; 
+    float nota = 10.0f;
+    double numero = 111111;
+    decimal valor = 500,54m;
+    
+    Console.WriteLine($"Nome = {nome}");
+    Console.WriteLine($"Sexo = {sexo}"); 
+    Console.WriteLine($"Estuda= {estuda}"); 
+    Console.WriteLine($"Idade = {idade}");
+    Console.WriteLine($"Parentes = {Parentes}"); 
+    Console.WriteLine($"Nota  = {nota}");
+    Console.WriteLine($"Número = {numero}");
+    Console.WriteLine($"Valor = {valor}");
+  }
+}
