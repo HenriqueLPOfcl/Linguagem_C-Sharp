@@ -1,0 +1,16 @@
+using System;
+class Concatenacao {
+  static void Main() {
+
+    string nome = "Henrique";
+    int idade = 20;
+    string faculdade = "Universidade Nove de Julho";
+    int semestres = 8; 
+    string curso = "Ciência da Computação";
+
+    Console.WriteLine(" Oi me chamo " + nome + " tenho " + idade + " anos ");  // Concatenação com operador '+' 
+
+    Console.WriteLine($" EStudo na faculdade {faculdade} tem {semestres} no curso de {curso}");  //  interpolação de strings 
+  }
+}
+
