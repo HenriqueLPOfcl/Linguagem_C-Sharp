@@ -1,0 +1,29 @@
+using System;
+
+class camaleao {
+  static void Main(){
+    var f = "Chamaeleonidae";   // f = família
+    var tA = 'C';               // tA = temperadora de Ambiente
+    var s = false;              // s = selvagem
+    var qE = 150 ;              // qEC = quantidade de Espécies 
+    var qC = 200;               // qC = quantidade de Camaleões
+    var l = 5.0f;               // l = largura
+    var a = 15.0;               // a = altura 
+    var gT = 10000.00m;         // gT = gasto Total 
+      
+    Console.WriteLine($" 8 Curiosidades sobre o Camaleão ");
+    Console.WriteLine(" ");
+    Console.WriteLine($" 1°- Familia: {f}");                   // string                                     
+    Console.WriteLine($" 2°- Temperatura: {tA}");              // char                            
+    Console.WriteLine($" 3°- Selvagem: {s}");                  // bool                               
+    Console.WriteLine($" 4°- Quantidade de Espécies: {qE}");   // int               
+    Console.WriteLine($" 5°- Quantidade de Camaleões: {qC}");  // long            
+    Console.WriteLine($" 6°- Largura: {l}");                   // float                               
+    Console.WriteLine($" 7°- Altura: {a}");                    // double                               
+    Console.WriteLine($" 8°- Gasto Total: {gT}");              // decimal                        
+    Console.WriteLine(" "); 
+    Console.WriteLine("  obsvação: Como o camaleão muda na natureza, o var também muda como variável na programação C#.");  
+    Console.WriteLine(" ");
+    Console.WriteLine(" Obrigado por ler Código!");
+  }
+}
