@@ -1,0 +1,13 @@
+using System;
+class Operadores1 {
+  static void Main() {
+    
+    decimal x = 200.00m, y = 500.00m;
+
+    Console.WriteLine(" Lógica");
+    Console.WriteLine($" {x} and {y} = {x && y}");
+    Console.WriteLine($" {x} or {y} = {x || y}");
+    Console.WriteLine($" Not {x} = {!x}");
+    Console.WriteLine($" Not {y} = {!y}");
+  }
+}
