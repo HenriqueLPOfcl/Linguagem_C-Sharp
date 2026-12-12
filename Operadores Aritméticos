@@ -10,15 +10,5 @@ class Operadores {
     Console.WriteLine($" {anoNovo} * {natal} = {anoNovo * natal}");
     Console.WriteLine($" {anoNovo} / {natal} = {anoNovo / natal}");
     Console.WriteLine($" {anoNovo} % {natal} = {anoNovo % natal}");
-
-    Console.WriteLine("");
-
-    Console.WriteLine(" Comparação");
-    Console.WriteLine($" {anoNovo} == {natal} = {anoNovo == natal}");
-    Console.WriteLine($" {anoNovo} != {natal} = {anoNovo != natal}");
-    Console.WriteLine($" {anoNovo} < {natal} = {anoNovo < natal}");
-    Console.WriteLine($" {anoNovo} > {natal} = {anoNovo > natal}");
-    Console.WriteLine($" {anoNovo} <= {natal} = {anoNovo <= natal}");
-    Console.WriteLine($" {anoNovo} >= {natal} = {anoNovo >= natal}");
   }
 }
