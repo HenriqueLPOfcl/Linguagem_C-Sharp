@@ -1,8 +1,8 @@
 using System;
-class Operadores1 {
+class Operadores3 {
   static void Main() {
     
-    decimal x = 200.00m, y = 500.00m;
+    bool x = true, y = false;
 
     Console.WriteLine(" Lógica");
     Console.WriteLine($" {x} and {y} = {x && y}");
