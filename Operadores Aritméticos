@@ -2,13 +2,13 @@ using System;
 class Operadores {
   static void Main() {
     
-    decimal anoNovo = 500.00m, natal = 200.00m; 
+    decimal x = 200.00m, y = 500.00m;
 
     Console.WriteLine(" Aritméticos");
-    Console.WriteLine($" {anoNovo} + {natal} = {anoNovo + natal}");
-    Console.WriteLine($" {anoNovo} - {natal} = {anoNovo - natal}");
-    Console.WriteLine($" {anoNovo} * {natal} = {anoNovo * natal}");
-    Console.WriteLine($" {anoNovo} / {natal} = {anoNovo / natal}");
-    Console.WriteLine($" {anoNovo} % {natal} = {anoNovo % natal}");
+    Console.WriteLine($" {x} + {y} = {x + y}");
+    Console.WriteLine($" {x} - {y} = {x - y}");
+    Console.WriteLine($" {x} * {y} = {x * y}");
+    Console.WriteLine($" {x} / {y} = {x / y}");
+    Console.WriteLine($" {x} % {y} = {x % y}");
   }
 }
