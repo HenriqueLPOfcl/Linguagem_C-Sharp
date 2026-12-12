@@ -1,0 +1,24 @@
+using System;
+class Operadores {
+  static void Main() {
+    
+    decimal anoNovo = 500.00m, natal = 200.00m; 
+
+    Console.WriteLine(" Aritméticos");
+    Console.WriteLine($" {anoNovo} + {natal} = {anoNovo + natal}");
+    Console.WriteLine($" {anoNovo} - {natal} = {anoNovo - natal}");
+    Console.WriteLine($" {anoNovo} * {natal} = {anoNovo * natal}");
+    Console.WriteLine($" {anoNovo} / {natal} = {anoNovo / natal}");
+    Console.WriteLine($" {anoNovo} % {natal} = {anoNovo % natal}");
+
+    Console.WriteLine("");
+
+    Console.WriteLine(" Comparação");
+    Console.WriteLine($" {anoNovo} == {natal} = {anoNovo == natal}");
+    Console.WriteLine($" {anoNovo} != {natal} = {anoNovo != natal}");
+    Console.WriteLine($" {anoNovo} < {natal} = {anoNovo < natal}");
+    Console.WriteLine($" {anoNovo} > {natal} = {anoNovo > natal}");
+    Console.WriteLine($" {anoNovo} <= {natal} = {anoNovo <= natal}");
+    Console.WriteLine($" {anoNovo} >= {natal} = {anoNovo >= natal}");
+  }
+}
