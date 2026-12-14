@@ -1,0 +1,11 @@
+class Mudanca {
+  static void Main() {
+    
+    int n = 0; 
+    
+    while (n <= 5000){
+        Console.WriteLine($"aumento de {n} seguidores");
+        n ++;
+    }
+  }
+}
