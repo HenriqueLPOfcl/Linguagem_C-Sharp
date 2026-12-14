@@ -1,0 +1,14 @@
+class Concurso {
+    static void Main(){
+        
+        int notas = 10;
+       
+        if(notas >= 10){
+            
+            Console.WriteLine("Provado");
+        }
+        else {
+            Console.WriteLine("Reprovado");
+        } 
+    }
+  }
