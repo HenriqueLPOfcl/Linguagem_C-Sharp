@@ -1,0 +1,31 @@
+class Movimentacao {    // movimentação
+    static void Main(){
+        
+        string m = "direita"; // m = movimento
+        
+        Console.Write("Você está ");
+        
+        switch(m){
+        
+            case "esquerda":
+                Console.WriteLine("Indo para esquerda");
+                break;
+            
+            case "direita":
+                Console.WriteLine("Indo para direita");
+                break;
+                
+           case "cima":
+                Console.WriteLine("Indo para cima");
+                break;
+            
+            case "baixo":
+                Console.WriteLine("Indo para baixo");
+                break;
+            
+            default:
+                Console.WriteLine("parado");
+                break;
+        }
+    }
+  }
